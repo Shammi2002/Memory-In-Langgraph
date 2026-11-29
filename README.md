@@ -21,8 +21,7 @@ To preserve the state of an ongoing conversation, we leverage LangGraph's native
 ## 3. Long-Term Memory (Semantic & Vector-Backed Store)
 To store user-specific attributes and profiles across different chat sessions, we implement a **long-term vector memory store**.
 - **`InMemoryStore` with Semantic Search**: Allows our agent to retrieve contextually relevant memories (e.g., academic background, career interests) rather than just exact keyword matches.
-- **Hugging Face Embeddings (`all-MiniLM-L6-v2`)**: To avoid expensive API subscription rates, this setup utilizes a highly efficient local embedding model running on your Colab instance (completely free-of-charge).
-- **Dual Namespace Strategy**: Separates user-specific metadata cleanly from structural message sequences.
+- **Hugging Face Embeddings (`all-MiniLM-L6-v2`)**: To avoid expensive API subscription rates, this setup utilizes a highly efficient local embedding model running on your Colab instance 
 
 ## 4. Architecture Overview
 
